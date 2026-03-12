@@ -3,6 +3,7 @@
 Черновой вариант, но он уже полезен.
 
 XSD (валидация) соответствие XML
+
 <img width="504" height="328" alt="image" src="https://github.com/user-attachments/assets/a12690d1-1b7a-44ff-b3a7-a13920263a94" />
 <img width="509" height="338" alt="image" src="https://github.com/user-attachments/assets/6401d576-6615-4018-ad8f-083afcc72ab0" />
 <img width="858" height="498" alt="image" src="https://github.com/user-attachments/assets/6443d828-b7a9-4637-8f7a-1f907c2b5d42" />
